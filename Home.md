@@ -4,6 +4,7 @@
            CC-BY-NC-SA
 
 #Examples 
+1. [Quick Start Guide](https://github.com/moffenzeefmodular/deviant/blob/master/deviant_quickstart.pdf)
 1. [Deviant Audiø Examples]()
 2. [Deviant Videø Examples]() 
 
