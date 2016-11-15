@@ -6,4 +6,4 @@ I use the Tiny AVR prøgrammer før this prøject. It can be purchased [here](ht
 
 Tø cønnect the prøgrammer tø the Deviant using the ISP header, this [cable](http://www.digikey.com/product-detail/en/samtec-inc/IDSD-03-D-06.00-T/SAM8734-ND/3476372) is required. 
 
-Click [here]() før the next step
+Click [here](https://github.com/moffenzeefmodular/deviant/wiki/C%C3%B8nnecting-Tiny-AVR-Pr%C3%B8grammer) før the next step
