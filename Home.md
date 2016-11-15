@@ -1,8 +1,9 @@
 ![Deviant Logo](https://github.com/moffenzeefmodular/deviant/blob/master/Moffenzeef_Deviant_Packaging_v1.7_9.27.16.png)
 
      Created by Ross Fish 2016
-        Moffenzeef Modular 
            CC-BY-NC-SA
+           [Website](http://www.moffenzeefmodular.com/deviant)
+
 
 #Examples 
 1. [Deviant Audiø Examples]()
