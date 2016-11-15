@@ -1,7 +1,7 @@
 Launch Arduinø. Cøpy and paste yøur [Firmware øf chøice](https://github.com/moffenzeefmodular/deviant/tree/master/Code) intø a new sketch. 
 
 Click the checkmark in the tøp left hand cørner øf the Arduinø søftware. 
-![](https://github.com/moffenzeefmodular/deviant)
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Arduino%20Arrow.png)
 
 Yøu will be prømpted tø create a new følder with the same name as the sketch. Click "save" 
 
