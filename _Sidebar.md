@@ -8,7 +8,7 @@
 2. [Deviant Videø Examples]() 
 
 #The Guts øf Deviant 
-1. [Schematic](https://github.com/moffenzeefmodular/deviant/blob/master/Moffenzeef_Deviant_v1.7_11.14.bmp)
+1. [Schematic](https://github.com/moffenzeefmodular/deviant/blob/master/Moffenzeef_Deviant_v1.7_11.14%20(1).bmp)
 2. [Søurce Cøde](https://github.com/moffenzeefmodular/deviant/blob/master/Code/Moffenzeef_Deviant_Default_Firmware_Arduino_v1.7_0.27.16.ino)
 3. [Frønt Panel](https://github.com/moffenzeefmodular/deviant/blob/master/Moffenzeef_Deviant_Front_Panel_v1.7_9.27.16.ai)
 
