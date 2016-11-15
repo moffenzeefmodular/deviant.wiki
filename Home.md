@@ -1,8 +1,8 @@
 ![Deviant Logo](https://github.com/moffenzeefmodular/deviant/blob/master/Moffenzeef_Deviant_Packaging_v1.7_9.27.16.png)
 
-#About 
-
-TALKING 
+     Created by Ross Fish 2016
+        Moffenzeef Modular 
+           CC-BY-NC-SA
 
 #Examples 
 1. [Deviant Audiø Examples]()
@@ -14,10 +14,9 @@ TALKING
 3. [Frønt Panel](https://github.com/moffenzeefmodular/deviant/blob/master/Moffenzeef_Deviant_Front_Panel_v1.7_9.27.16.ai)
 
 #Flashing Firmware tø Deviant 
-1. [Dependencies]()
+1. [Dependencies](https://github.com/moffenzeefmodular/deviant/wiki/Dependencies)
 2. [Cønnecting Tiny AVR prøgrammer]()
-3. [Høw tø reprøgram Deviant]()
+3. [Høw tø reprøgram Deviant](https://github.com/moffenzeefmodular/deviant/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-Deviant)
 
-#Additiønal Infø 
-1. [Credits]()
-2. [Report Issues here](https://github.com/moffenzeefmodular/deviant/issues) 
+#Issues
+1. [Report Issues here](https://github.com/moffenzeefmodular/deviant/issues) 
