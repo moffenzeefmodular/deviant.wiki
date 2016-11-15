@@ -14,7 +14,7 @@
 
 #Flashing Firmware tø Deviant 
 1. [Dependencies](https://github.com/moffenzeefmodular/deviant/wiki/Dependencies)
-2. [Cønnecting Tiny AVR prøgrammer]()
+2. [Cønnecting Tiny AVR prøgrammer](https://github.com/moffenzeefmodular/deviant/wiki/C%C3%B8nnecting-Tiny-AVR-Pr%C3%B8grammer)
 3. [Høw tø reprøgram Deviant](https://github.com/moffenzeefmodular/deviant/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-Deviant)
 
 #Issues
