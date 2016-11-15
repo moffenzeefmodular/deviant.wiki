@@ -2,8 +2,6 @@
 
      Created by Ross Fish 2016
            CC-BY-NC-SA
-           [Website](http://www.moffenzeefmodular.com/deviant)
-
 
 #Examples 
 1. [Deviant Audiø Examples]()
