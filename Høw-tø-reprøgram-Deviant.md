@@ -21,5 +21,5 @@ If upløad was successful Arduinø will read "Done Uploading"
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Done%20uploading.png)
 
-All set! Click [here](https://github.com/moffenzeefmodular/MSG/wiki) to go home.
+All set! Click [here](https://github.com/moffenzeefmodular/deviant/wiki) to go home.
 
